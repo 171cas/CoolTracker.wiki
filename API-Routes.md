@@ -1,6 +1,6 @@
 # API Routes 
 
-##CoolTracker
+## CoolTracker
 This route renders the landing page of the app. If the user is logged in, instead it will render the workouts completed by the user and its followed.
 
 * GET /
