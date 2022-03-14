@@ -14,8 +14,8 @@ Users can sign up, log in, or log in as demo user.
 
 ## Workouts
 Users can get a list of workouts or details about a single workout  
-* **GET /workouts** : get a list of all workouts recorded by the user
-* **GET /workout/:id** : get all the details about a single specific workout.
-* **POST /workouts** : create a new workout
-* **PUT /workout/:id** : update details about a single specific workout.
-* **DELETE /workout/:id** : delete a single workout and all its associated exercises.
+* **GET /workouts** >> get a list of all workouts recorded by the user
+* **GET /workout/:id** >> get all the details about a single specific workout.
+* **POST /workouts** >> create a new workout
+* **PUT /workout/:id** >> update details about a single specific workout.
+* **DELETE /workout/:id** >> delete a single workout and all its associated exercises.
