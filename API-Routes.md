@@ -6,7 +6,7 @@ This route renders the landing page of the app. If the user is logged in, instea
 * **GET /**
 
 ## Auth Users
-Users can sign up, log in, or log in as demo user.
+Users can sign up, log in or log in as demo user.
 * **GET /signup** get the sign up form.
 * **POST /signup** create a new user.
 * **GET /login** get the log in form
