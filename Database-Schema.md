@@ -3,11 +3,14 @@
 This is the link to the Database Schema: https://dbdiagram.io/d/622fdedfdf21d94038614fba.
 (You will find the code bellow)
 
-![Screen Shot 2022-03-14 at 7 35 04 PM](https://user-images.githubusercontent.com/70457320/158283282-4b558eda-971e-4e46-86b7-5c163b49b3dd.png)
+
+![Screen Shot 2022-03-15 at 10 46 51 AM](https://user-images.githubusercontent.com/70457320/158417027-06150f9d-b8d1-4375-ab47-2636d2f75667.png)
 
 
 This is the code for the Database Schema in dbdiagram.io
+
 // Creating tables
+
 Table Users {
   id int [pk, increment] // auto-increment
   username varchar [not null, unique]
@@ -17,7 +20,6 @@ Table Users {
   hashed_password varchar
   created_at timestamp
   updated_at timestamp
-  country_code int
 }
 
 Table Workouts {
@@ -27,6 +29,7 @@ Table Workouts {
   notes text
   completion_time time
   calories_burned int
+  body_weight float
   created_at timestamp
   updated_at timestamp
  }
@@ -39,6 +42,7 @@ Table Exercises {
   distance int
   sets int
   reps int
+  weight int
   notes text
   completion_time time
   calories_burned int
@@ -85,9 +89,6 @@ Table Message {
  }
 
 // Creating references
-// You can also define relaionship separately
-// > many-to-one; < one-to-many; - one-to-one
-
 
 Ref: Workouts.user_id > Users.id
 
@@ -108,7 +109,5 @@ Ref: Chat.user_b > Users.id
 
 Ref: Message.user_id > Users.id
 Ref: Message.chat_id > Chat.id
-
-
 //----------------------------------------------//
 
