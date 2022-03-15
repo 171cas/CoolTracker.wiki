@@ -5,15 +5,14 @@ As a logged in User (or Demo User) I want to be able to read any created workout
 
 If I forgot to log out of the application, I want my session to end after a certain period of time.
 
+MVPS: 
 
-***Replace default README File***
 **User Story**
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
+https://github.com/171cas/CoolTracker#readme
+
 **Acceptance Criteria**
 - [ ] Readme located at the root of your project has been updated with info from the wiki.  
-See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
-
-
 
 ***Replace default favicon File***
 **User Story**
@@ -75,13 +74,6 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
 
-
-
-
-
-
-
-
 ***Logout Functionality Complete***
 **User Story**
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
@@ -106,17 +98,31 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 ***Auth Styling Complete***
 **User Story**
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-**NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
 
-Create User Story for Feature A
-Read User Story for Feature A
-Update User Story for Feature A
-Delete User Story for Feature A
+***Workout Functionality Complete***
+**User Story**
+As a Logged In User, I can create, read, edit or delete a workout where I will be able to add exercises.  
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for create a Workout
+- [ ] A Workout can be successfully created
+- [ ] Workouts will be rendered in the creator user profile
+- [ ] A link/button appears in the navigation for edit a Workout
+- [ ] A Workout can be successfully edited
+- [ ] A link/button appears in the navigation for delete a Workout
+- [ ] A Workout can be successfully delete
 
-Create User Story for Feature B
-Read User Story for Feature B
-Update User Story for Feature B
-Delete User Story for Feature B
+***Exercise Functionality Complete***
+**User Story**
+As a Logged In User, I can create, read, edit or delete an Exercise.  
+**Acceptance Criteria**
+- [ ] A link/button appears in the navigation for create a Exercise
+- [ ] A Exercise can be successfully created
+- [ ] Exercise will be rendered in the creator user workout page.
+- [ ] A link/button appears in the navigation for edit a Exercise
+- [ ] An Exercise can be successfully edited
+- [ ] A link/button appears in the navigation for delete a Exercise
+- [ ] An Exercise can be successfully delete
+
