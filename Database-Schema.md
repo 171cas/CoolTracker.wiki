@@ -1,9 +1,10 @@
 # CoolTracker
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/622fdedfdf21d94038614fba'> </iframe>
 
-This is the link to 
+This is the link to the Database Schema: https://dbdiagram.io/d/622fdedfdf21d94038614fba.
+(You will find the code bellow)
+
 ![Screen Shot 2022-03-14 at 7 35 04 PM](https://user-images.githubusercontent.com/70457320/158283282-4b558eda-971e-4e46-86b7-5c163b49b3dd.png)
-the Database Schema: https://dbdiagram.io/d/622fdedfdf21d94038614fba.
+
 
 This is the code for the Database Schema in dbdiagram.io
 // Creating tables
