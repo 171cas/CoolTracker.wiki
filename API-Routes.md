@@ -21,7 +21,7 @@ Users can get information about themselves and other users in their correspondin
 
 ## Workouts
 Users can get a list of workouts or details about a single workout.  
-* **GET /workouts** >> get a list of all workouts recorded by the user.
+* **GET /workouts** >> get a list of all workouts recorded in the database.
 * **GET /workout/:id** >> get all the details about a specific workout.
 * **POST /workouts** >> create a new workout.
 * **PUT /workout/:id** >> update details about a specific workout.
