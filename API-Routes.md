@@ -5,12 +5,14 @@ This route renders the landing page of the app. If the user is logged in, instea
 
 * **GET /**
 
-## Auth Users
+## Auth/Session Users
 Users can sign up, log in or log in as demo user.
 * **GET /signup** get the sign up form.
-* **POST /signup** create a new user.
-* **GET /login** get the log in form
-* **POST /login** log in the user if the credentials are correct.
+* **POST /users** create a new user.
+* **GET /login** get the log in form.
+* **GET /session** restore session user.
+* **POST /session** log in the user if the credentials are correct.
+* **DELETE /session** log out the session's current user.
 
 
 ## User
